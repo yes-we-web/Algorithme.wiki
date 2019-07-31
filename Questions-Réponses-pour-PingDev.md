@@ -12,4 +12,12 @@
 
 **Question :** Quel est le but de l’algorithme de tri par insertion ?
 
-**Réponse :** - Le principe du tri par insertion est donc d'insérer à la nième répétition le nième élément à la bonne place.
+**Réponse :** - Le principe du tri par insertion est donc d'insérer à la nième répétition le énième élément à la bonne place.
+
+**Question :** De quand date le premier algorithme ?
+
+**Réponse :** Impossible à déterminer ... ;-) Mais on peut parler de l'algorithme d'Euclide.
+
+**Question :** Qu est ce qu'un algorithme ?
+
+**Réponse :** Un algorithme est une méthode ou un procédé décrit pas à pas. Ce n'est pas un problème de décision, mais                                  de méthode pour résoudre un tel problème.
