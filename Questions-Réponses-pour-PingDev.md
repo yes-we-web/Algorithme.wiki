@@ -16,7 +16,7 @@
 
 **Question :** De quand date le premier algorithme ?
 
-**Réponse :** Impossible à déterminer ... ;-) Mais on peut parler de l'algorithme d'Euclide.
+**Réponse :** Impossible à déterminer ... ;-) Mais on peut parler de l'algorithme d'Euclide (le père de la géométrie).
 
 **Question :** Qu est ce qu'un algorithme ?
 
